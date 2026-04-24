@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Biscoito da Sorte",
+    "slug": "biscoito-da-sorte",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF8E1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8E1"
+      }
+    },
+    "web": {
+      "favicon": "./assets/biscoito-fechado.png"
+    }
+  }
+}
